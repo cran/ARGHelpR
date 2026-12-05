@@ -1,0 +1,40 @@
+Package: ARGHelpR
+Title: Summarize and Visualize Ancestral Recombination Graphs
+Version: 1.0.0
+Authors@R: 
+    c(person("Keaka", "Farleigh", , "keakafarleigh@gmail.com", role = c("aut", "cre", "cph"), comment = c(ORCID = "0000-0002-9195-121X")),
+    person("Dylan K.","Highland", , "dylan.highland@virginia.edu", role = c("aut", "ctb"), comment = c(ORCID = "0009-0000-2757-9161")),
+    person("Megan G.", "Alderman", , "hbs5rf@virginia.edu", role = c("aut", "ctb"), comment = c(ORCID = "0000-0003-2586-9151")),
+    person("Ellie M.", "Faber", , "vwf9gq@virginia.edu", role = c("aut", "ctb"), comment = c(ORCID = "0009-0007-3863-5801")),
+    person("Lukas", "Westermann Salas", , "kgw6sp@virginia.edu", role = c("aut", "ctb"), comment = c(ORCID = "0009-0008-2716-6699")),
+    person("Drew R.", "Schield", , "drew.schield@virginia.edu", role = c("aut","cph", "ctb"), comment = c(ORCID = "0000-0001-7854-9480")))
+Description: Summarize and visualize ancestral recombination graphs. 'ARGHelpR' uses bed files output from ancestral recombination graph (ARG) estimation programs to calculate various statistics that can be used to identify different forms of natural selection. 'ARGHelpR' also allows users to visualize ARGs and provides educational resources on its website.  
+URL: https://kfarleigh.github.io/ARGHelpR/
+BugReports: https://github.com/kfarleigh/ARGHelpR/issues
+License: GPL (>= 3)
+Encoding: UTF-8
+Config/roxygen2/version: 8.1.0
+Suggests: knitr, rmarkdown, testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Imports: ape, dplyr, magrittr, parallel, phangorn, phytools, stats
+Depends: R (>= 4.6)
+LazyData: true
+VignetteBuilder: knitr
+Config/Needs/website: rmarkdown
+NeedsCompilation: no
+Packaged: 2026-11-13 15:40:14 UTC; keaka
+Author: Keaka Farleigh [aut, cre, cph] (ORCID:
+    <https://orcid.org/0000-0002-9195-121X>),
+  Dylan K. Highland [aut, ctb] (ORCID:
+    <https://orcid.org/0009-0000-2757-9161>),
+  Megan G. Alderman [aut, ctb] (ORCID:
+    <https://orcid.org/0000-0003-2586-9151>),
+  Ellie M. Faber [aut, ctb] (ORCID:
+    <https://orcid.org/0009-0007-3863-5801>),
+  Lukas Westermann Salas [aut, ctb] (ORCID:
+    <https://orcid.org/0009-0008-2716-6699>),
+  Drew R. Schield [aut, cph, ctb] (ORCID:
+    <https://orcid.org/0000-0001-7854-9480>)
+Maintainer: Keaka Farleigh <keakafarleigh@gmail.com>
+Repository: CRAN
+Date/Publication: 2026-12-05 15:50:13 UTC
